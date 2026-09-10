@@ -14,7 +14,8 @@ const mockAnalysisData = {
         estimatedValue: "₹2,800 - ₹3,600 / ton",
         processing: "Shredding, drying & mechanical briquetting/pelleting",
         benefits: "Direct substitute for industrial coal, zero stubble burning pollution",
-        difficulty: "Easy"
+        difficulty: "Easy",
+        potentialBuyers: "Bioenergy Plants, Brick Kilns, Power Grids"
       },
       {
         method: "Biochar & Soil Conditioner",
@@ -23,7 +24,8 @@ const mockAnalysisData = {
         estimatedValue: "₹4,200 - ₹5,800 / ton",
         processing: "Controlled pyrolysis at 450°C - 500°C",
         benefits: "Locks soil carbon for 100+ years, increases crop yield by 15-20%",
-        difficulty: "Medium"
+        difficulty: "Medium",
+        potentialBuyers: "Organic Farms, Carbon Credit Aggregators"
       },
       {
         method: "Paddy Straw Mushroom Substrate",
@@ -32,7 +34,8 @@ const mockAnalysisData = {
         estimatedValue: "₹3,000 - ₹4,500 / ton",
         processing: "Soaking, pasteurization, and spawning",
         benefits: "High profit cash crop yield within 14-21 days",
-        difficulty: "Medium"
+        difficulty: "Medium",
+        potentialBuyers: "Mushroom Cultivators, Agri-Enterprises"
       },
       {
         method: "Aerobic Organic Compost",
@@ -41,47 +44,13 @@ const mockAnalysisData = {
         estimatedValue: "₹1,400 - ₹2,200 / ton",
         processing: "Windrow composting with microbial culture",
         benefits: "Restores soil micro-flora and organic matter",
-        difficulty: "Easy"
+        difficulty: "Easy",
+        potentialBuyers: "Local Farmers, Nurseries"
       }
     ],
     co2OffsetKg: 1400,
     burningAvoidedPercent: 100,
-    aiSummary: "Paddy Straw has exceptional calorific and cellulose value. Highly demanded by regional Compressed Bio-Gas (CBG) units and mushroom growers. Baling allows bulk shipping to power plants."
-  },
-  'Paddy Husk': {
-    overallScore: 92,
-    recommendations: [
-      {
-        method: "Rice Husk Ash (RHA) for Cement & Silica",
-        suitability: "High",
-        suitabilityScore: 95,
-        estimatedValue: "₹3,500 - ₹4,800 / ton",
-        processing: "Controlled incineration in power plant boilers",
-        benefits: "90%+ amorphous silica content used in green concrete and insulation",
-        difficulty: "Easy"
-      },
-      {
-        method: "Gasifier Fuel & Bioenergy",
-        suitability: "High",
-        suitabilityScore: 93,
-        estimatedValue: "₹2,600 - ₹3,400 / ton",
-        processing: "Direct feeding to biomass gasifiers",
-        benefits: "Generates syngas for industrial heat",
-        difficulty: "Easy"
-      },
-      {
-        method: "Poultry Bedding & Insulation",
-        suitability: "Medium",
-        suitabilityScore: 82,
-        estimatedValue: "₹2,000 - ₹2,800 / ton",
-        processing: "Dust extraction and packaging",
-        benefits: "Absorbs moisture and retains warmth in livestock farms",
-        difficulty: "Easy"
-      }
-    ],
-    co2OffsetKg: 1250,
-    burningAvoidedPercent: 100,
-    aiSummary: "Rice husk is an abundant, uniform biowaste with very low moisture. High silica content makes it valuable for energy generation and green cement production."
+    aiSummary: "Paddy Straw has exceptional calorific and cellulose value. Highly demanded by regional Compressed Bio-Gas (CBG) units and mushroom growers."
   },
   'Coconut Waste': {
     overallScore: 97,
@@ -93,7 +62,8 @@ const mockAnalysisData = {
         estimatedValue: "₹6,000 - ₹8,500 / ton",
         processing: "Husk decortication, sieving & hydraulic compaction",
         benefits: "Premium growing medium for greenhouse horticulture & export market",
-        difficulty: "Medium"
+        difficulty: "Medium",
+        potentialBuyers: "Horticulture Exporters, Greenhouses"
       },
       {
         method: "Activated Carbon from Coconut Shells",
@@ -102,21 +72,13 @@ const mockAnalysisData = {
         estimatedValue: "₹8,000 - ₹12,000 / ton",
         processing: "Carbonization & high-temperature steam activation",
         benefits: "High microporosity ideal for water purification and air filters",
-        difficulty: "Hard"
-      },
-      {
-        method: "Coir Fiber Mattresses & Geo-textiles",
-        suitability: "High",
-        suitabilityScore: 90,
-        estimatedValue: "₹5,500 - ₹7,200 / ton",
-        processing: "Fibre extraction and weaving",
-        benefits: "100% biodegradable soil erosion control blankets",
-        difficulty: "Medium"
+        difficulty: "Hard",
+        potentialBuyers: "Water Treatment Plants, Industrial Filter Makers"
       }
     ],
     co2OffsetKg: 1800,
     burningAvoidedPercent: 100,
-    aiSummary: "Coconut waste is a high-value commercial biowaste. Husk yields cocopeat with massive export potential while shells produce industrial activated carbon."
+    aiSummary: "Coconut waste is a high-value commercial biowaste. Husk yields cocopeat with export potential while shells produce industrial activated carbon."
   },
   'Banana Waste': {
     overallScore: 89,
@@ -128,7 +90,8 @@ const mockAnalysisData = {
         estimatedValue: "₹4,500 - ₹6,500 / ton",
         processing: "Pseudostem rasping and fiber extraction machine",
         benefits: "Replaces synthetic polyester with biodegradable natural fiber",
-        difficulty: "Medium"
+        difficulty: "Medium",
+        potentialBuyers: "Textile Mills, Handicraft Cooperatives"
       },
       {
         method: "Organic Liquid Fertilizer (Sap)",
@@ -137,16 +100,8 @@ const mockAnalysisData = {
         estimatedValue: "₹3,000 - ₹4,200 / ton",
         processing: "Sap extraction press and micro-nutrient fortification",
         benefits: "Rich in potassium and micro-nutrients for foliar spraying",
-        difficulty: "Easy"
-      },
-      {
-        method: "Handmade Artisanal Paper",
-        suitability: "Medium",
-        suitabilityScore: 80,
-        estimatedValue: "₹3,800 - ₹5,000 / ton",
-        processing: "Pulping and screen drying",
-        benefits: "High tensile strength eco-paper packaging",
-        difficulty: "Medium"
+        difficulty: "Easy",
+        potentialBuyers: "Organic Fertilizer Manufacturers"
       }
     ],
     co2OffsetKg: 1300,
@@ -162,87 +117,27 @@ const mockAnalysisData = {
         suitabilityScore: 96,
         estimatedValue: "₹3,400 - ₹4,800 / ton",
         processing: "Fiber depithing & chemical/mechanical pulping",
-        benefits: "Replaces single-use plastics with compostable plates and food containers",
-        difficulty: "Medium"
+        benefits: "Replaces single-use plastics with compostable plates and packaging",
+        difficulty: "Medium",
+        potentialBuyers: "Packaging Manufacturers, Eco-tableware Brands"
       },
       {
-        method: "Sugar Mill Boiler Cogeneration Fuel",
+        method: "Boiler Cogeneration Fuel",
         suitability: "High",
         suitabilityScore: 92,
         estimatedValue: "₹2,500 - ₹3,300 / ton",
-        processing: "Direct feeding to captive power plants",
-        benefits: "Powers sugar mills and supplies excess green grid electricity",
-        difficulty: "Easy"
-      },
-      {
-        method: "Enriched Cattle Feed / Bagasse Silage",
-        suitability: "Medium",
-        suitabilityScore: 81,
-        estimatedValue: "₹2,000 - ₹2,900 / ton",
-        processing: "Molasses & urea treatment with steam softening",
-        benefits: "Emergency roughage fodder during dry seasons",
-        difficulty: "Easy"
+        processing: "Direct feeding to captive power boilers",
+        benefits: "Powers sugar mills and supplies excess green electricity",
+        difficulty: "Easy",
+        potentialBuyers: "Sugar Mills, Biomass Power Plants"
       }
     ],
     co2OffsetKg: 1550,
     burningAvoidedPercent: 100,
     aiSummary: "Sugarcane Bagasse is a prime raw material for plastic-free packaging and energy cogeneration."
-  },
-  'Cotton Stalks': {
-    overallScore: 88,
-    recommendations: [
-      {
-        method: "Particle Board & MDF Manufacturing",
-        suitability: "High",
-        suitabilityScore: 92,
-        estimatedValue: "₹3,200 - ₹4,500 / ton",
-        processing: "Chipping, resin mixing & hot pressing",
-        benefits: "Saves natural timber forests by substituting wood particle boards",
-        difficulty: "Medium"
-      },
-      {
-        method: "Biochar & Pyrolysis Energy",
-        suitability: "High",
-        suitabilityScore: 90,
-        estimatedValue: "₹3,800 - ₹5,200 / ton",
-        processing: "Kiln pyrolysis",
-        benefits: "Eradicates pink bollworm pest carryover while enhancing soil carbon",
-        difficulty: "Medium"
-      }
-    ],
-    co2OffsetKg: 1450,
-    burningAvoidedPercent: 100,
-    aiSummary: "Uprooted cotton stalks are hard woody stems excellent for particle board production and biochar."
-  },
-  'Maize Residue': {
-    overallScore: 90,
-    recommendations: [
-      {
-        method: "Nutritious Cattle Silage & Fodder",
-        suitability: "High",
-        suitabilityScore: 95,
-        estimatedValue: "₹2,800 - ₹3,800 / ton",
-        processing: "Chaffing, inoculant addition and anaerobic fermentation",
-        benefits: "High digestibility fodder for dairy cattle, boosts milk yield",
-        difficulty: "Easy"
-      },
-      {
-        method: "Cellulosic Ethanol Biofuel",
-        suitability: "High",
-        suitabilityScore: 89,
-        estimatedValue: "₹3,000 - ₹4,200 / ton",
-        processing: "Enzymatic hydrolysis and fermentation",
-        benefits: "2G ethanol blending for automotive fuel",
-        difficulty: "Hard"
-      }
-    ],
-    co2OffsetKg: 1350,
-    burningAvoidedPercent: 100,
-    aiSummary: "Corn stover (maize residue) is a nutritious fodder base for dairy livestock and a high-yield feedstock for 2G ethanol refineries."
   }
 };
 
-// Default fallback generator if waste type isn't specifically matched
 function getDefaultMockAnalysis(wasteType, quantity, unit) {
   const qtyNum = parseFloat(quantity) || 100;
   const qtyTons = unit === 'kg' ? qtyNum / 1000 : qtyNum;
@@ -251,40 +146,43 @@ function getDefaultMockAnalysis(wasteType, quantity, unit) {
     overallScore: 88,
     recommendations: [
       {
-        method: `Organic Bio-Composting for ${wasteType}`,
+        method: `Bio-Briquettes & Pellets from ${wasteType}`,
         suitability: "High",
-        suitabilityScore: 90,
-        estimatedValue: "₹1,800 - ₹2,500 / ton",
-        processing: "Shredding and microbial decomposition",
-        benefits: "Converts raw agricultural residue into nutrient-dense organic fertilizer",
-        difficulty: "Easy"
+        suitabilityScore: 92,
+        estimatedValue: "₹2,500 - ₹3,600 / ton",
+        processing: "Drying, shredding & high-pressure mechanical compaction",
+        benefits: "Direct replacement for fossil coal, eliminates open-air burning pollution",
+        difficulty: "Easy",
+        potentialBuyers: "Biomass Power Plants, Industrial Kilns"
       },
       {
-        method: `Biomass Briquettes & Pellets`,
+        method: `Enriched Organic Compost`,
         suitability: "High",
-        suitabilityScore: 86,
-        estimatedValue: "₹2,600 - ₹3,600 / ton",
-        processing: "Drying and mechanical compaction",
-        benefits: "Clean thermal biomass fuel for industrial boilers",
-        difficulty: "Easy"
+        suitabilityScore: 88,
+        estimatedValue: "₹1,500 - ₹2,200 / ton",
+        processing: "Shredding and microbial culture inoculants in windrow piles",
+        benefits: "Restores soil organic carbon, improves moisture retention",
+        difficulty: "Easy",
+        potentialBuyers: "Local Farmers, Organic Nurseries"
       },
       {
-        method: `Soil Mulching & Moisture Retention`,
+        method: `Mushroom Cultivation Substrate`,
         suitability: "Medium",
-        suitabilityScore: 78,
-        estimatedValue: "₹1,200 - ₹1,800 / ton",
-        processing: "Surface spreading on active farm beds",
-        benefits: "Prevents weed growth and retains soil moisture during dry spells",
-        difficulty: "Easy"
+        suitabilityScore: 80,
+        estimatedValue: "₹2,800 - ₹4,000 / ton",
+        processing: "Water soaking, heat pasteurization, and spawn inoculation",
+        benefits: "Generates high-value commercial edible mushrooms",
+        difficulty: "Medium",
+        potentialBuyers: "Mushroom Farms, Agri-enterprises"
       }
     ],
     co2OffsetKg: Math.round(qtyTons * 1350),
     burningAvoidedPercent: 100,
-    aiSummary: `${wasteType} is an abundant agricultural residue. Direct composting or briquetting converts this potential waste into a sustainable revenue source while avoiding open field burning.`
+    aiSummary: `${wasteType} possesses excellent lignocellulosic properties. Converting it into bio-briquettes, compost, or mushroom substrate yields sustainable income while reducing carbon footprint.`
   };
 }
 
-// Endpoint: AI Waste Analysis
+// POST /api/ai/analyze - Waste Analysis with Gemini API & domain fallback
 router.post('/analyze', async (req, res) => {
   try {
     const { wasteType, quantity, unit, location, moistureContent, description } = req.body;
@@ -295,35 +193,34 @@ router.post('/analyze', async (req, res) => {
 
     const apiKey = process.env.GEMINI_API_KEY;
 
-    // Check if Gemini API key exists
     if (apiKey) {
       try {
         const ai = new GoogleGenAI({ apiKey });
-        const prompt = `You are an expert Agricultural Engineer and Circular Economy Specialist.
-Analyze the following agricultural waste entry:
+        const prompt = `You are AgriCircular AI, an expert Agricultural Waste Specialist.
+Analyze the following biowaste listing:
 - Waste Type: ${wasteType}
 - Quantity: ${quantity} ${unit || 'kg'}
 - Location: ${location || 'India'}
-- Moisture Level: ${moistureContent || 'Standard'}
-- Description: ${description || 'Harvest residue'}
+- Description: ${description || 'Agricultural harvest residue'}
 
-Provide a structured JSON response (no markdown fences, raw JSON only) matching this exact format:
+Respond strictly with a valid raw JSON object (no markdown, no backticks, no markdown fence):
 {
   "overallScore": 92,
   "recommendations": [
     {
-      "method": "Utilization Method Name",
+      "method": "Option Name",
       "suitability": "High",
-      "suitabilityScore": 95,
+      "suitabilityScore": 94,
       "estimatedValue": "₹X,XXX - ₹Y,YYY / ton",
-      "processing": "Required Processing Steps",
-      "benefits": "Key Environmental & Economic Benefits",
-      "difficulty": "Easy"
+      "processing": "Processing details",
+      "benefits": "Environmental & economic gains",
+      "difficulty": "Easy",
+      "potentialBuyers": "Target Buyer Types"
     }
   ],
-  "co2OffsetKg": 1500,
+  "co2OffsetKg": 1400,
   "burningAvoidedPercent": 100,
-  "aiSummary": "Executive summary paragraph explaining top monetization avenues."
+  "aiSummary": "Executive summary paragraph."
 }`;
 
         const response = await ai.models.generateContent({
@@ -332,7 +229,6 @@ Provide a structured JSON response (no markdown fences, raw JSON only) matching 
         });
 
         const responseText = response.text || '';
-        // Parse JSON from output
         const jsonMatch = responseText.match(/\{[\s\S]*\}/);
         if (jsonMatch) {
           const parsedData = JSON.parse(jsonMatch[0]);
@@ -343,7 +239,7 @@ Provide a structured JSON response (no markdown fences, raw JSON only) matching 
           });
         }
       } catch (geminiErr) {
-        console.warn('Gemini API call failed, falling back to built-in domain AI engine:', geminiErr.message);
+        console.warn('Gemini API call error, utilizing Agritech fallback AI:', geminiErr.message);
       }
     }
 
@@ -352,28 +248,158 @@ Provide a structured JSON response (no markdown fences, raw JSON only) matching 
     if (!baseAnalysis) {
       baseAnalysis = getDefaultMockAnalysis(wasteType, quantity, unit);
     } else {
-      // Calculate dynamic CO2 based on quantity
       const qtyNum = parseFloat(quantity) || 100;
       const qtyTons = unit === 'kg' ? qtyNum / 1000 : qtyNum;
       baseAnalysis = {
         ...baseAnalysis,
-        co2OffsetKg: Math.round(qtyTons * (baseAnalysis.co2OffsetKg / 1.2 || 1400))
+        co2OffsetKg: Math.round(qtyTons * 1400)
       };
     }
-
-    // Artificial tiny delay for realistic AI processing feel
-    await new Promise(r => setTimeout(r, 600));
 
     res.json({
       success: true,
       isLiveAI: false,
-      note: apiKey ? 'Fallback domain AI engine used' : 'Gemini API key not set. Using built-in Agritech AI Engine.',
+      note: apiKey ? 'Fallback AI engine used' : 'Built-in AgriCircular AI Engine used.',
       analysis: baseAnalysis
     });
 
   } catch (err) {
     console.error('AI Analysis Error:', err);
     res.status(500).json({ error: 'Failed to complete AI analysis' });
+  }
+});
+
+// POST /api/ai/chat - AgriCircular Chatbot Assistant
+router.post('/chat', async (req, res) => {
+  try {
+    const { message, history } = req.body;
+
+    if (!message) {
+      return res.status(400).json({ error: 'Message is required' });
+    }
+
+    const apiKey = process.env.GEMINI_API_KEY;
+
+    if (apiKey) {
+      try {
+        const ai = new GoogleGenAI({ apiKey });
+        const prompt = `You are AgriCircular AI, a helpful, encouraging, and knowledgeable virtual assistant specialized in agricultural waste utilization, stubble burning reduction, organic composting, bioenergy briquettes, biochar, and circular economy practices for Indian farmers and biowaste recyclers.
+User message: "${message}"
+
+Give a clear, practical, easy-to-understand response (in bullet points where appropriate). Keep tone friendly and empowering. Include real estimate ranges in Indian Rupees (₹) and safety/processing tips where helpful.`;
+
+        const response = await ai.models.generateContent({
+          model: 'gemini-2.5-flash',
+          contents: prompt,
+        });
+
+        if (response && response.text) {
+          return res.json({
+            success: true,
+            reply: response.text,
+            isLiveAI: true
+          });
+        }
+      } catch (geminiErr) {
+        console.warn('Gemini chat error, fallback used:', geminiErr.message);
+      }
+    }
+
+    // Smart Fallback Domain Chatbot
+    const lowerMsg = message.toLowerCase();
+    let reply = "";
+
+    if (lowerMsg.includes('paddy straw') || lowerMsg.includes('stubble')) {
+      reply = `🌾 **Paddy Straw (Stubble) Utilization Guide:**\n\n` +
+        `Instead of burning paddy straw, here are the top 3 profitable ways to utilize it:\n\n` +
+        `1. **Bio-briquettes / CBG Fuel:** Compacted paddy straw can be sold to Compressed Bio-Gas (CBG) plants or industrial power boilers. Estimated Value: **₹2,500 – ₹3,500 per ton**.\n` +
+        `2. **Paddy Straw Mushroom Cultivation:** Paddy straw is an ideal substrate for growing high-demand edible mushrooms with a crop cycle of just 14–20 days.\n` +
+        `3. **Organic Composting & Biochar:** In-situ decomposition with microbial spray converts straw into rich organic humus, restoring soil nitrogen and carbon.\n\n` +
+        `💡 *Tip: Use the 'Add Waste' section on AgriCircular to connect directly with regional biomass buyers!*`;
+    } else if (lowerMsg.includes('banana') || lowerMsg.includes('pseudostem')) {
+      reply = `🍌 **Banana Waste-to-Value Opportunities:**\n\n` +
+        `Banana pseudostems and stalks offer rich economic potential:\n\n` +
+        `1. **Eco-Friendly Fiber:** Banana stem fiber can be extracted for high-strength eco-textiles and biodegradable paper packaging. Estimated Value: **₹4,500 – ₹6,500 per ton**.\n` +
+        `2. **Liquid Organic Sap (Potassium Booster):** Pressing banana stem liquid yields a potassium-rich organic liquid fertilizer suitable for foliar sprays.\n` +
+        `3. **Artisanal Paper & Crafts:** Banana pulp is widely used in handmade paper production.`;
+    } else if (lowerMsg.includes('coconut') || lowerMsg.includes('coir')) {
+      reply = `🥥 **Coconut Waste Monetization:**\n\n` +
+        `1. **Cocopeat Blocks:** Coconut husk pith is shredded and compressed into cocopeat blocks, heavily demanded in greenhouse horticulture and export markets. Value: **₹6,000 – ₹8,500 per ton**.\n` +
+        `2. **Activated Carbon from Shells:** Hard coconut shells yield high-grade activated carbon used in water purification filters worldwide (Value: **₹8,000 – ₹12,000+ per ton**).\n` +
+        `3. **Coir Erosion Blankets:** Fibers are woven into geo-textiles to prevent soil erosion.`;
+    } else if (lowerMsg.includes('sugarcane') || lowerMsg.includes('bagasse')) {
+      reply = `🎋 **Sugarcane Bagasse Solutions:**\n\n` +
+        `1. **Biodegradable Tableware:** Bagasse pulp replaces plastic plates and containers (Value: **₹3,400 – ₹4,800 per ton**).\n` +
+        `2. **Co-generation Fuel:** Sugar mills use bagasse boilers to generate green grid electricity.\n` +
+        `3. **Cattle Feed Silage:** Steam-treated bagasse mixed with molasses serves as roughage fodder.`;
+    } else if (lowerMsg.includes('burn') || lowerMsg.includes('pollution') || lowerMsg.includes('co2')) {
+      reply = `🔥 **Why Stop Stubble Burning?**\n\n` +
+        `• Burning 1 ton of straw destroys **5.5 kg Nitrogen, 2.3 kg Phosphorus, 25 kg Potassium, and 1.2 kg Sulphur** in your soil.\n` +
+        `• Open burning emits toxic fine particulate matter (PM2.5) and CO₂ gases.\n` +
+        `• **AgriCircular Solution:** Log your waste on our platform so buyers pay you for what was previously burned!`;
+    } else {
+      reply = `🌱 **AgriCircular AI Assistant:**\n\n` +
+        `I am here to help you monetize your agricultural biowaste! You can ask me:\n` +
+        `• *"How can I convert paddy straw into bio-briquettes?"*\n` +
+        `• *"What is the estimated value of 500 kg coconut husk?"*\n` +
+        `• *"How to make organic compost from maize stalks?"*\n` +
+        `• *"How does AgriCircular marketplace connect farmers to buyers?"*\n\n` +
+        `Feel free to enter your waste quantity and location, and I will recommend the best circular economy conversion pathway!`;
+    }
+
+    res.json({
+      success: true,
+      reply,
+      isLiveAI: false
+    });
+
+  } catch (err) {
+    console.error('AI Chat Error:', err);
+    res.status(500).json({ error: 'Failed to process AI chat request' });
+  }
+});
+
+// POST /api/ai/estimate-value - Value Estimator endpoint
+router.post('/estimate-value', (req, res) => {
+  try {
+    const { wasteType, quantity, unit, location } = req.body;
+    const qtyNum = parseFloat(quantity) || 100;
+    const qtyTons = unit === 'kg' ? qtyNum / 1000 : qtyNum;
+
+    const priceMap = {
+      'Paddy Straw': { min: 2500, max: 3500 },
+      'Paddy Husk': { min: 2800, max: 4200 },
+      'Sugarcane Waste': { min: 2600, max: 4500 },
+      'Coconut Waste': { min: 6000, max: 9500 },
+      'Banana Waste': { min: 4000, max: 6200 },
+      'Corn Stalk': { min: 2400, max: 3600 },
+      'Animal Waste': { min: 1800, max: 2800 },
+      'Default': { min: 2000, max: 3200 }
+    };
+
+    const rate = priceMap[wasteType] || priceMap['Default'];
+    const minTotal = Math.round(qtyTons * rate.min);
+    const maxTotal = Math.round(qtyTons * rate.max);
+    const co2SavedKg = Math.round(qtyTons * 1380);
+
+    res.json({
+      success: true,
+      wasteType,
+      quantity: qtyNum,
+      unit: unit || 'kg',
+      quantityTons: qtyTons.toFixed(2),
+      estimatedValueRange: {
+        min: minTotal,
+        max: maxTotal,
+        currency: '₹',
+        formatted: `₹${minTotal.toLocaleString('en-IN')} – ₹${maxTotal.toLocaleString('en-IN')}`
+      },
+      perTonRate: `₹${rate.min} – ₹${rate.max} / ton`,
+      co2SavedKg,
+      disclaimer: 'This is an approximate estimate and may vary based on location, quality, moisture content, local market demand, and processing.'
+    });
+  } catch (err) {
+    res.status(500).json({ error: 'Failed to compute estimate' });
   }
 });
 

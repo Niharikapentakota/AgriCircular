@@ -2,29 +2,55 @@
   "users": [
     {
       "id": "u-farmer-1",
-      "name": "Ramesh Patel",
-      "email": "ramesh@farm.org",
+      "name": "Ravi Kumar",
+      "email": "farmer@agricircular.org",
       "phone": "+91 98765 43210",
       "userType": "farmer",
-      "location": "Ludhiana, Punjab",
-      "farmSize": "12 Acres",
-      "totalWasteContributed": 14.5,
-      "totalEarnings": 38400,
-      "joinedCollections": [
-        "col-1"
-      ],
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "farmSize": "15 Acres",
+      "totalWasteContributed": 12.5,
+      "totalEarnings": 34500,
+      "joinedCollections": ["col-1"],
       "avatar": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=150&auto=format&fit=crop&q=80",
       "createdAt": "2026-01-15T08:30:00.000Z"
     },
     {
+      "id": "u-farmer-2",
+      "name": "Suresh",
+      "email": "suresh@farm.org",
+      "phone": "+91 98123 45678",
+      "userType": "farmer",
+      "location": "Vizianagaram, Andhra Pradesh",
+      "farmSize": "8 Acres",
+      "totalWasteContributed": 8.2,
+      "totalEarnings": 22000,
+      "joinedCollections": [],
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "createdAt": "2026-02-01T10:15:00.000Z"
+    },
+    {
+      "id": "u-farmer-3",
+      "name": "Lakshmi",
+      "email": "lakshmi@farm.org",
+      "phone": "+91 97890 12345",
+      "userType": "farmer",
+      "location": "Srikakulam, Andhra Pradesh",
+      "farmSize": "10 Acres",
+      "totalWasteContributed": 6.8,
+      "totalEarnings": 19500,
+      "joinedCollections": [],
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+      "createdAt": "2026-02-10T11:45:00.000Z"
+    },
+    {
       "id": "u-buyer-1",
       "name": "GreenFuel BioEnergy Ltd",
-      "email": "procurement@greenfuel.in",
+      "email": "buyer@agricircular.org",
       "phone": "+91 98111 22334",
       "userType": "buyer",
-      "location": "Jalandhar, Punjab",
+      "location": "Visakhapatnam, Andhra Pradesh",
       "company": "GreenFuel BioEnergy",
-      "requirements": "Paddy Straw, Sugarcane Bagasse, Biomass",
+      "requirements": "Paddy Straw, Sugarcane Bagasse, Biomass Pellets",
       "avatar": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=150&auto=format&fit=crop&q=80",
       "createdAt": "2026-01-10T10:00:00.000Z"
     },
@@ -41,516 +67,147 @@
   ],
   "wasteEntries": [
     {
-      "id": "w-1786721101692",
-      "userId": "u-farmer-1",
-      "farmerName": "Ramesh Patel",
-      "wasteType": "Paddy Straw",
-      "quantity": 500,
-      "unit": "kg",
-      "location": "vizag",
-      "date": "2026-08-14",
-      "moistureContent": "14%",
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80",
-      "status": "Available",
-      "aiAnalysis": {
-        "overallScore": 95,
-        "recommendations": [
-          {
-            "method": "Biomass Pellets / Compressed Bio-Gas (CBG)",
-            "suitability": "High",
-            "suitabilityScore": 96,
-            "estimatedValue": "₹2,800 - ₹3,600 / ton",
-            "processing": "Shredding, drying & mechanical briquetting/pelleting",
-            "benefits": "Direct substitute for industrial coal, zero stubble burning pollution",
-            "difficulty": "Easy"
-          },
-          {
-            "method": "Biochar & Soil Conditioner",
-            "suitability": "High",
-            "suitabilityScore": 92,
-            "estimatedValue": "₹4,200 - ₹5,800 / ton",
-            "processing": "Controlled pyrolysis at 450°C - 500°C",
-            "benefits": "Locks soil carbon for 100+ years, increases crop yield by 15-20%",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Paddy Straw Mushroom Substrate",
-            "suitability": "High",
-            "suitabilityScore": 89,
-            "estimatedValue": "₹3,000 - ₹4,500 / ton",
-            "processing": "Soaking, pasteurization, and spawning",
-            "benefits": "High profit cash crop yield within 14-21 days",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Aerobic Organic Compost",
-            "suitability": "Medium",
-            "suitabilityScore": 78,
-            "estimatedValue": "₹1,400 - ₹2,200 / ton",
-            "processing": "Windrow composting with microbial culture",
-            "benefits": "Restores soil micro-flora and organic matter",
-            "difficulty": "Easy"
-          }
-        ],
-        "co2OffsetKg": 583,
-        "burningAvoidedPercent": 100,
-        "aiSummary": "Paddy Straw has exceptional calorific and cellulose value. Highly demanded by regional Compressed Bio-Gas (CBG) units and mushroom growers. Baling allows bulk shipping to power plants."
-      },
-      "createdAt": "2026-08-14T15:25:01.692Z"
-    },
-    {
-      "id": "w-1786721049740",
-      "userId": "u-farmer-1",
-      "farmerName": "Ramesh Patel",
-      "wasteType": "Paddy Straw",
-      "quantity": 500,
-      "unit": "kg",
-      "location": "vishakapatnam",
-      "date": "2026-08-14",
-      "moistureContent": "14%",
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80",
-      "status": "Available",
-      "aiAnalysis": {
-        "overallScore": 95,
-        "recommendations": [
-          {
-            "method": "Biomass Pellets / Compressed Bio-Gas (CBG)",
-            "suitability": "High",
-            "suitabilityScore": 96,
-            "estimatedValue": "₹2,800 - ₹3,600 / ton",
-            "processing": "Shredding, drying & mechanical briquetting/pelleting",
-            "benefits": "Direct substitute for industrial coal, zero stubble burning pollution",
-            "difficulty": "Easy"
-          },
-          {
-            "method": "Biochar & Soil Conditioner",
-            "suitability": "High",
-            "suitabilityScore": 92,
-            "estimatedValue": "₹4,200 - ₹5,800 / ton",
-            "processing": "Controlled pyrolysis at 450°C - 500°C",
-            "benefits": "Locks soil carbon for 100+ years, increases crop yield by 15-20%",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Paddy Straw Mushroom Substrate",
-            "suitability": "High",
-            "suitabilityScore": 89,
-            "estimatedValue": "₹3,000 - ₹4,500 / ton",
-            "processing": "Soaking, pasteurization, and spawning",
-            "benefits": "High profit cash crop yield within 14-21 days",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Aerobic Organic Compost",
-            "suitability": "Medium",
-            "suitabilityScore": 78,
-            "estimatedValue": "₹1,400 - ₹2,200 / ton",
-            "processing": "Windrow composting with microbial culture",
-            "benefits": "Restores soil micro-flora and organic matter",
-            "difficulty": "Easy"
-          }
-        ],
-        "co2OffsetKg": 583,
-        "burningAvoidedPercent": 100,
-        "aiSummary": "Paddy Straw has exceptional calorific and cellulose value. Highly demanded by regional Compressed Bio-Gas (CBG) units and mushroom growers. Baling allows bulk shipping to power plants."
-      },
-      "createdAt": "2026-08-14T15:24:09.740Z"
-    },
-    {
-      "id": "w-1786720797465",
-      "userId": "u-farmer-1",
-      "farmerName": "Ramesh Patel",
-      "wasteType": "Banana Waste",
-      "quantity": 2705,
-      "unit": "kg",
-      "location": "Ludhiana, Punjab",
-      "date": "2026-08-14",
-      "moistureContent": "14%",
-      "description": "",
-      "image": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80",
-      "status": "Available",
-      "aiAnalysis": {
-        "overallScore": 89,
-        "recommendations": [
-          {
-            "method": "Natural Fiber Extraction for Eco-Textiles",
-            "suitability": "High",
-            "suitabilityScore": 94,
-            "estimatedValue": "₹4,500 - ₹6,500 / ton",
-            "processing": "Pseudostem rasping and fiber extraction machine",
-            "benefits": "Replaces synthetic polyester with biodegradable natural fiber",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Organic Liquid Fertilizer (Sap)",
-            "suitability": "High",
-            "suitabilityScore": 88,
-            "estimatedValue": "₹3,000 - ₹4,200 / ton",
-            "processing": "Sap extraction press and micro-nutrient fortification",
-            "benefits": "Rich in potassium and micro-nutrients for foliar spraying",
-            "difficulty": "Easy"
-          },
-          {
-            "method": "Handmade Artisanal Paper",
-            "suitability": "Medium",
-            "suitabilityScore": 80,
-            "estimatedValue": "₹3,800 - ₹5,000 / ton",
-            "processing": "Pulping and screen drying",
-            "benefits": "High tensile strength eco-paper packaging",
-            "difficulty": "Medium"
-          }
-        ],
-        "co2OffsetKg": 2930,
-        "burningAvoidedPercent": 100,
-        "aiSummary": "Banana pseudostems contain long natural fibers suitable for sustainable textile fashion, handicraft paper, and liquid organic potassium fertilizer."
-      },
-      "createdAt": "2026-08-14T15:19:57.465Z"
-    },
-    {
       "id": "w-101",
       "userId": "u-farmer-1",
-      "farmerName": "Ramesh Patel",
+      "farmerName": "Ravi Kumar",
       "wasteType": "Paddy Straw",
-      "quantity": 1200,
+      "quantity": 500,
       "unit": "kg",
-      "location": "Ludhiana, Punjab",
-      "date": "2026-08-10",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "date": "2026-08-20",
       "moistureContent": "14%",
-      "description": "Clean paddy straw harvested from Basmati crop. Free from dust and stones. Baler accessible field.",
+      "description": "Dry paddy straw harvested from 5 acres. Baled and ready for collection.",
       "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80",
-      "status": "Listed",
-      "aiAnalysis": {
-        "overallScore": 94,
-        "recommendations": [
-          {
-            "method": "Biomass Pellets / Biofuel",
-            "suitability": "High",
-            "suitabilityScore": 96,
-            "estimatedValue": "₹2,800 - ₹3,500 / ton",
-            "processing": "Shredding & Mechanical Baling",
-            "benefits": "Direct replacement for industrial coal, high thermal calorific value",
-            "difficulty": "Easy"
-          },
-          {
-            "method": "Biochar Production",
-            "suitability": "High",
-            "suitabilityScore": 92,
-            "estimatedValue": "₹4,000 - ₹5,500 / ton",
-            "processing": "Pyrolysis in low-oxygen kiln",
-            "benefits": "Long-term soil carbon sequestration, improves moisture retention",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Mushroom Substrate",
-            "suitability": "High",
-            "suitabilityScore": 88,
-            "estimatedValue": "₹3,000 - ₹4,200 / ton",
-            "processing": "Pasteurization & Composting",
-            "benefits": "Ideal medium for Paddy Straw Mushroom (Volvariella volvacea)",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Organic Eco-Compost",
-            "suitability": "Medium",
-            "suitabilityScore": 78,
-            "estimatedValue": "₹1,500 - ₹2,200 / ton",
-            "processing": "Aerobic decomposition with nitrogen mix",
-            "benefits": "Returns essential NPK nutrients back to farmland",
-            "difficulty": "Easy"
-          }
-        ],
-        "co2OffsetKg": 1680,
-        "burningAvoidedPercent": 100,
-        "aiSummary": "Paddy straw with low moisture (14%) is highly suitable for Biomass Pelleting and Biochar production. High demand in regional thermal power units and mushroom farms."
-      },
-      "createdAt": "2026-08-10T14:20:00.000Z"
+      "status": "Available",
+      "createdAt": "2026-08-20T10:00:00.000Z"
     },
     {
       "id": "w-102",
-      "userId": "u-farmer-1",
-      "farmerName": "Ramesh Patel",
-      "wasteType": "Sugarcane Bagasse",
-      "quantity": 2500,
+      "userId": "u-farmer-2",
+      "farmerName": "Suresh",
+      "wasteType": "Banana Waste",
+      "quantity": 250,
       "unit": "kg",
-      "location": "Ludhiana, Punjab",
-      "date": "2026-08-05",
-      "moistureContent": "22%",
-      "description": "Crushed sugarcane residue from local mill processing. High fiber content.",
-      "image": "https://images.unsplash.com/photo-1595113316349-9fa4eb24f884?w=600&auto=format&fit=crop&q=80",
-      "status": "In Pool",
-      "aiAnalysis": {
-        "overallScore": 91,
-        "recommendations": [
-          {
-            "method": "Paper & Pulp Board",
-            "suitability": "High",
-            "suitabilityScore": 95,
-            "estimatedValue": "₹3,200 - ₹4,500 / ton",
-            "processing": "Fiber extraction & pulping",
-            "benefits": "Eco-friendly alternative to wood pulp, sturdy packaging material",
-            "difficulty": "Medium"
-          },
-          {
-            "method": "Cogeneration Fuel",
-            "suitability": "High",
-            "suitabilityScore": 90,
-            "estimatedValue": "₹2,600 - ₹3,400 / ton",
-            "processing": "Drying and direct combustion",
-            "benefits": "Generates green electricity & steam for regional sugar units",
-            "difficulty": "Easy"
-          }
-        ],
-        "co2OffsetKg": 3250,
-        "burningAvoidedPercent": 100,
-        "aiSummary": "Sugarcane Bagasse is an excellent renewable raw material for paper pulp and boiler fuel."
-      },
-      "createdAt": "2026-08-05T09:15:00.000Z"
+      "location": "Vizianagaram, Andhra Pradesh",
+      "date": "2026-08-21",
+      "moistureContent": "25%",
+      "description": "Banana pseudostems ideal for natural fiber extraction or liquid sap fertilizer.",
+      "image": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80",
+      "status": "Available",
+      "createdAt": "2026-08-21T14:30:00.000Z"
     },
     {
       "id": "w-103",
-      "userId": "u-farmer-1",
-      "farmerName": "Ramesh Patel",
+      "userId": "u-farmer-3",
+      "farmerName": "Lakshmi",
       "wasteType": "Coconut Waste",
-      "quantity": 850,
+      "quantity": 150,
       "unit": "kg",
-      "location": "Ludhiana, Punjab",
-      "date": "2026-07-28",
+      "location": "Srikakulam, Andhra Pradesh",
+      "date": "2026-08-22",
       "moistureContent": "10%",
-      "description": "Dry coconut husk and shell residue.",
+      "description": "Clean coconut husks and pith for cocopeat block manufacturing.",
       "image": "https://images.unsplash.com/photo-1543362906-acfc16c67564?w=600&auto=format&fit=crop&q=80",
-      "status": "Processed",
-      "aiAnalysis": {
-        "overallScore": 96,
-        "recommendations": [
-          {
-            "method": "Cocopeat & Coir Fiber",
-            "suitability": "High",
-            "suitabilityScore": 98,
-            "estimatedValue": "₹5,000 - ₹7,000 / ton",
-            "processing": "Decortication & Sieving",
-            "benefits": "High water holding capacity for hydroponics and nursery soil",
-            "difficulty": "Medium"
-          }
-        ],
-        "co2OffsetKg": 1190,
-        "burningAvoidedPercent": 100,
-        "aiSummary": "Coconut waste yields premium Cocopeat with international export value."
-      },
-      "createdAt": "2026-07-28T11:00:00.000Z"
+      "status": "Available",
+      "createdAt": "2026-08-22T09:15:00.000Z"
+    },
+    {
+      "id": "w-104",
+      "userId": "u-farmer-1",
+      "farmerName": "Ravi Kumar",
+      "wasteType": "Corn Stalk",
+      "quantity": 300,
+      "unit": "kg",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "date": "2026-08-23",
+      "moistureContent": "18%",
+      "description": "Corn stover after kernel harvest, suitable for silage fodder or bio-gas.",
+      "image": "https://images.unsplash.com/photo-1601600520626-cd09a0947735?w=600&auto=format&fit=crop&q=80",
+      "status": "Available",
+      "createdAt": "2026-08-23T11:00:00.000Z"
     }
   ],
   "marketplace": [
     {
-      "id": "m-201",
-      "type": "buyer_need",
-      "title": "Paddy Straw Required for Bioenergy Plant",
-      "buyerName": "GreenFuel BioEnergy Ltd",
-      "buyerId": "u-buyer-1",
+      "id": "m-1",
+      "wasteId": "w-101",
+      "sellerId": "u-farmer-1",
+      "sellerName": "Ravi Kumar",
       "wasteType": "Paddy Straw",
-      "quantityRequired": 50,
-      "unit": "Tons",
-      "offeredPrice": 3200,
-      "priceUnit": "per ton",
-      "location": "Jalandhar / Ludhiana Region",
-      "urgency": "High",
-      "description": "Urgent requirement for dry baled paddy straw for compressed biogas (CBG) production. Transportation provided for bulk pools above 10 tons.",
-      "contactPhone": "+91 98111 22334",
-      "status": "Active",
-      "createdAt": "2026-08-01T10:00:00.000Z"
+      "title": "500 kg High Quality Paddy Straw Bales",
+      "quantity": 500,
+      "unit": "kg",
+      "price": 1500,
+      "estimatedValueRange": "₹1,400 - ₹2,000",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "type": "Sell",
+      "status": "Available",
+      "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&auto=format&fit=crop&q=80",
+      "description": "500 kg dry baled paddy straw ready for immediate dispatch to bio-briquette or CBG plants.",
+      "createdAt": "2026-08-20T11:00:00.000Z"
     },
     {
-      "id": "m-202",
-      "type": "buyer_need",
-      "title": "Coconut Shell & Husk needed for Activated Carbon",
-      "buyerName": "EcoCarbon Solutions",
-      "buyerId": "u-buyer-2",
-      "wasteType": "Coconut Waste",
-      "quantityRequired": 20,
-      "unit": "Tons",
-      "offeredPrice": 6200,
-      "priceUnit": "per ton",
-      "location": "Coimbatore & Pollachi",
-      "urgency": "Medium",
-      "description": "Seeking clean coconut shells with moisture under 15% for high-grade activated carbon synthesis.",
-      "contactPhone": "+91 94433 11224",
-      "status": "Active",
-      "createdAt": "2026-08-03T12:30:00.000Z"
-    },
-    {
-      "id": "m-203",
-      "type": "buyer_need",
-      "title": "Banana Pseudostem Fiber for Sustainable Textiles",
-      "buyerName": "TexGreen Innovations",
-      "buyerId": "u-buyer-3",
+      "id": "m-2",
+      "wasteId": "w-102",
+      "sellerId": "u-farmer-2",
+      "sellerName": "Suresh",
       "wasteType": "Banana Waste",
-      "quantityRequired": 15,
-      "unit": "Tons",
-      "offeredPrice": 4800,
-      "priceUnit": "per ton",
-      "location": "Sangli & Jalgaon",
-      "urgency": "Normal",
-      "description": "Procuring harvested banana pseudostems for fiber extraction used in biodegradable fabrics and eco-crafts.",
-      "contactPhone": "+91 97654 32199",
-      "status": "Active",
-      "createdAt": "2026-08-07T16:45:00.000Z"
+      "title": "250 kg Fresh Banana Pseudostems",
+      "quantity": 250,
+      "unit": "kg",
+      "price": 1200,
+      "estimatedValueRange": "₹1,000 - ₹1,600",
+      "location": "Vizianagaram, Andhra Pradesh",
+      "type": "Sell",
+      "status": "Available",
+      "image": "https://images.unsplash.com/photo-1528825871115-3581a5387919?w=600&auto=format&fit=crop&q=80",
+      "description": "High fiber banana pseudostem waste ideal for textile fiber raspers or organic liquid sap extraction.",
+      "createdAt": "2026-08-21T15:00:00.000Z"
     },
     {
-      "id": "m-204",
-      "type": "buyer_need",
-      "title": "Sugarcane Bagasse for Paper Pulp Mill",
-      "buyerName": "Satpura Paper Products",
-      "buyerId": "u-buyer-4",
-      "wasteType": "Sugarcane Waste",
-      "quantityRequired": 40,
-      "unit": "Tons",
-      "offeredPrice": 3400,
-      "priceUnit": "per ton",
-      "location": "Kolhapur & Belgaum",
-      "urgency": "High",
-      "description": "Buying fresh sugarcane bagasse residue in large quantities for eco-friendly tableware production.",
-      "contactPhone": "+91 93210 98765",
-      "status": "Active",
-      "createdAt": "2026-08-09T09:10:00.000Z"
+      "id": "m-3",
+      "wasteId": "w-103",
+      "sellerId": "u-farmer-3",
+      "sellerName": "Lakshmi",
+      "wasteType": "Coconut Waste",
+      "title": "150 kg Dry Coconut Husks for Cocopeat",
+      "quantity": 150,
+      "unit": "kg",
+      "price": 1000,
+      "estimatedValueRange": "₹900 - ₹1,400",
+      "location": "Srikakulam, Andhra Pradesh",
+      "type": "Sell",
+      "status": "Available",
+      "image": "https://images.unsplash.com/photo-1543362906-acfc16c67564?w=600&auto=format&fit=crop&q=80",
+      "description": "Sun-dried coconut husks suitable for cocopeat blocks, activated charcoal, or geo-textiles.",
+      "createdAt": "2026-08-22T10:00:00.000Z"
     }
   ],
-  "communityCollections": [
+  "requests": [
     {
-      "id": "col-1",
-      "title": "Ludhiana Paddy Straw Bulk Drive",
-      "wasteType": "Paddy Straw",
+      "id": "req-101",
+      "listingId": "m-1",
+      "wasteId": "w-101",
+      "buyerId": "u-buyer-1",
       "buyerName": "GreenFuel BioEnergy Ltd",
-      "targetQuantity": 30,
-      "currentQuantity": 18.7,
-      "unit": "Tons",
-      "offeredPrice": 3300,
-      "priceUnit": "per ton",
-      "location": "Ludhiana Central Depot, Punjab",
-      "farmersCount": 14,
-      "status": "Active",
-      "deadline": "2026-08-30",
-      "description": "Smallholder paddy farmers in Ludhiana combining straw to meet 30 Ton minimum shipment for free transportation pickup by GreenFuel BioEnergy.",
-      "participants": [
-        {
-          "farmerId": "u-farmer-1",
-          "farmerName": "Ramesh Patel",
-          "committedQty": 2.5,
-          "joinedAt": "2026-08-11T10:00:00.000Z"
-        },
-        {
-          "farmerId": "u-farmer-9",
-          "farmerName": "Gurpreet Singh",
-          "committedQty": 3.2,
-          "joinedAt": "2026-08-11T14:30:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "col-2",
-      "title": "Sangli Sugarcane Bagasse Collective",
-      "wasteType": "Sugarcane Waste",
-      "buyerName": "Satpura Paper Products",
-      "targetQuantity": 25,
-      "currentQuantity": 21,
-      "unit": "Tons",
-      "offeredPrice": 3500,
-      "priceUnit": "per ton",
-      "location": "Sangli Industrial Estate, MH",
-      "farmersCount": 11,
-      "status": "Active",
-      "deadline": "2026-09-05",
-      "description": "Cooperative pool aggregating sugarcane bagasse after harvest season for direct delivery to paper mills.",
-      "participants": []
-    },
-    {
-      "id": "col-3",
-      "title": "Coimbatore Coir & Husk Aggregation",
-      "wasteType": "Coconut Waste",
-      "buyerName": "EcoCarbon Solutions",
-      "targetQuantity": 15,
-      "currentQuantity": 8.4,
-      "unit": "Tons",
-      "offeredPrice": 6400,
-      "priceUnit": "per ton",
-      "location": "Pollachi Collection Hub, TN",
-      "farmersCount": 8,
-      "status": "Active",
-      "deadline": "2026-09-12",
-      "description": "Coconut growers pooling husks for biochar and activated carbon manufacturing plant.",
-      "participants": []
+      "sellerId": "u-farmer-1",
+      "sellerName": "Ravi Kumar",
+      "wasteType": "Paddy Straw",
+      "quantity": 500,
+      "unit": "kg",
+      "offeredPrice": 1500,
+      "message": "We would like to purchase your 500 kg Paddy Straw for our biomass briquette plant in Visakhapatnam. Can pickup this week.",
+      "status": "pending",
+      "location": "Visakhapatnam, Andhra Pradesh",
+      "createdAt": "2026-08-24T09:30:00.000Z"
     }
   ],
   "impactStats": {
-    "totalWasteReusedTons": 4828.705,
-    "stubbleBurningAvoidedTons": 3953.705,
-    "co2OffsetTons": 6760.187,
-    "participatingFarmers": 1420,
-    "totalFarmerIncomeINR": 14850000,
-    "monthlyImpact": [
-      {
-        "month": "Mar",
-        "wasteTons": 320,
-        "incomeThousand": 960,
-        "co2Tons": 448
-      },
-      {
-        "month": "Apr",
-        "wasteTons": 450,
-        "incomeThousand": 1350,
-        "co2Tons": 630
-      },
-      {
-        "month": "May",
-        "wasteTons": 610,
-        "incomeThousand": 1830,
-        "co2Tons": 854
-      },
-      {
-        "month": "Jun",
-        "wasteTons": 820,
-        "incomeThousand": 2460,
-        "co2Tons": 1148
-      },
-      {
-        "month": "Jul",
-        "wasteTons": 1150,
-        "incomeThousand": 3560,
-        "co2Tons": 1610
-      },
-      {
-        "month": "Aug",
-        "wasteTons": 1475,
-        "incomeThousand": 4690,
-        "co2Tons": 2065
-      }
-    ],
-    "wasteTypeBreakdown": [
-      {
-        "name": "Paddy Straw",
-        "value": 42,
-        "color": "#1b4332"
-      },
-      {
-        "name": "Sugarcane Bagasse",
-        "value": 24,
-        "color": "#2d6a4f"
-      },
-      {
-        "name": "Coconut Waste",
-        "value": 15,
-        "color": "#d97706"
-      },
-      {
-        "name": "Cotton Stalks",
-        "value": 11,
-        "color": "#52b788"
-      },
-      {
-        "name": "Banana & Others",
-        "value": 8,
-        "color": "#b7e4c7"
-      }
-    ]
+    "totalWasteReusedTons": 12.5,
+    "stubbleBurningAvoidedTons": 12.5,
+    "co2OffsetTons": 17.5,
+    "economicValueGenerated": 185000,
+    "farmersBenefited": 42,
+    "impactScore": 82
   }
 }
